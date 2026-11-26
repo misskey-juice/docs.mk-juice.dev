@@ -5,6 +5,16 @@ Major changes to misskey-juice's JUICE-specific features. This does not include 
 > [!note]
 > This page is updated manually and may lag behind the [Japanese changelog](../../juice/changelog.md). If you need the latest information, please check the Japanese page (or the GitHub releases page above) as well.
 
+## v2026.11.1-juice+5.1
+
+This release incorporates upstream Misskey 2026.11.1. There are no new JUICE-specific features.
+
+- You can switch to another antenna from the antenna timeline.
+- Tapping outside an image or video closes the viewer. If zoomed in, it resets to the original size.
+- A new setting lets you automatically expand URL previews.
+- Includes upstream security fixes.
+- For server admins, the pnpm version is `12.20.0`. Node.js requirements and startup commands are the same as in [5.0](#v2026-11-0-juice-5-0). This release includes one upstream migration, `1794917481157-following-request-id.js`.
+
 ## v2026.11.0-juice+5.0
 
 A release that follows upstream Misskey 2026.11.0 (see the [upstream changelog](https://github.com/misskey-dev/misskey/blob/develop/CHANGELOG.md) for upstream changes). Because the upstream version went up, the JUICE version moved from 4.x to 5.0. There are no new JUICE-specific features.
