@@ -5,6 +5,16 @@
 > [!note]
 > 本页面为手动更新,可能无法及时反映[日语更新日志](../../juice/changelog.md)的最新内容。如需最新信息,请同时参阅日语页面(或上方 GitHub 发布页面)。
 
+## v2026.12.0-juice+6.0
+
+此版本跟进官方 Misskey 2026.12.0（官方的变更请参阅[官方更新日志](https://github.com/misskey-dev/misskey/blob/develop/CHANGELOG.md)）。由于官方版本号提升，JUICE 的版本从 5.x 变为 6.0。没有 JUICE 独有的新功能。
+
+- 图片编辑新增暗角和泛光效果。“黑白”效果的强度和边框的圆角也可以调整了。
+- 改进了在云盘中移动所选文件（包括批量移动）的处理。
+- [中继时间线](./relay-timeline.md)现在也能识别主机名大小写与登记的 URL 不同的中继。
+- 包含官方的安全修复。
+- 服务器管理员须知。与官方一致，Redis 连接库更新为 ioredis v6。连接仍使用 RESP2。如需使用 RESP3，请在配置文件的 `redis` 等项目中指定 `protocol: 3`。pnpm 版本为 `12.24.0`。Node.js 要求和启动方式与 [5.0](#v2026-11-0-juice-5-0) 相同。包含 1 项官方数据库迁移 `1796020350111-TruncateUserEmojis`。
+
 ## v2026.11.1-juice+5.1
 
 此版本合入了官方 Misskey 2026.11.1 的变更。没有 JUICE 独有的新功能。

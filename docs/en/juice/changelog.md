@@ -5,6 +5,16 @@ Major changes to misskey-juice's JUICE-specific features. This does not include 
 > [!note]
 > This page is updated manually and may lag behind the [Japanese changelog](../../juice/changelog.md). If you need the latest information, please check the Japanese page (or the GitHub releases page above) as well.
 
+## v2026.12.0-juice+6.0
+
+This release follows upstream Misskey 2026.12.0 (see the [upstream changelog](https://github.com/misskey-dev/misskey/blob/develop/CHANGELOG.md) for upstream changes). Because the upstream version changed, the JUICE version moves from 5.x to 6.0. There are no new JUICE-specific features.
+
+- Image editing adds vignette and bloom effects. You can now also adjust the strength of the "Monochrome" effect and the corner radius of frames.
+- Moving selected files in the drive, including moving several at once, has been improved.
+- The [relay timeline](./relay-timeline.md) now recognizes a relay even when the letter case of its host name differs from the registered URL.
+- Includes upstream security fixes.
+- For server admins, the Redis client library is now ioredis v6, following upstream. Connections still use RESP2. To use RESP3, set `protocol: 3` in items such as `redis` in the config file. The pnpm version is `12.24.0`. Node.js requirements and startup commands are the same as in [5.0](#v2026-11-0-juice-5-0). This release includes one upstream migration, `1796020350111-TruncateUserEmojis`.
+
 ## v2026.11.1-juice+5.1
 
 This release incorporates upstream Misskey 2026.11.1. There are no new JUICE-specific features.
