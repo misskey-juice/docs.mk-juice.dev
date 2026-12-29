@@ -22,7 +22,7 @@ Steps for a fresh install of misskey-juice. The overall flow is nearly the same 
 
 ## Prerequisites
 
-- Node.js v24.22.3 or later, or v26.13.1 or later (following the same version requirements as upstream Misskey; from v2026.11.0-juice+5.0, **it no longer starts on Node.js v22**)
+- Node.js v24.24.0 or later, or v26.15.1 or later (following the same version requirements as upstream Misskey; the requirement was raised in v2026.12.1-juice+6.1; from v2026.11.0-juice+5.0, **it no longer starts on Node.js v22**)
 - pnpm
 - PostgreSQL (**18 or later is recommended**. For a fresh install, use as new a version as you reasonably can for performance and stability reasons)
 - Redis (or a Redis-compatible alternative such as valkey)

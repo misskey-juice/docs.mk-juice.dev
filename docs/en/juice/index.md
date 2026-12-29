@@ -34,6 +34,10 @@ outline: false
 - [Antenna](./antenna.md)
 - [Import approval](./import-approval.md)
 - [JUICE entrance](./entrance.md)
+- [Hosted games](./hosted-games.md)
+- [Mascot](./mascot.md)
+- [Channel federation](./channel-federation.md)
+- [Web search](./web-search.md)
 
 ## Other
 

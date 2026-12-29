@@ -5,6 +5,31 @@
 > [!note]
 > 本页面为手动更新,可能无法及时反映[日语更新日志](../../juice/changelog.md)的最新内容。如需最新信息,请同时参阅日语页面(或上方 GitHub 发布页面)。
 
+## v2026.12.1-juice+6.1
+
+配合跟进官方 Misskey 2026.12.1 的版本(包含安全修复。官方的变更内容请参阅[官方更新日志](https://github.com/misskey-dev/misskey/blob/develop/CHANGELOG.md))。
+
+- 新增[托管游戏](./hosted-games.md)。可以在 Misskey Games 页面游玩放在服务器上的 HTML 游戏(用 TurboWarp 导出的 Scratch 游戏等)。已登录时,存档会保存到账号中
+- 新增[吉祥物](./mascot.md)。在设置的"JUICE"中开启后,nyanpuppu 会在屏幕上四处走动(默认关闭)
+- 新增[频道联合](./channel-federation.md)。为频道设置联合用话题标签后,该频道的帖子也会公开送达其他服务器(不设置则与以前一样不联合)
+- 现在可以在时间线上方和小组件中放置[网页搜索](./web-search.md)框
+- 在首页・社交时间线的"…"菜单中新增"隐藏首页、仅关注者和私信帖子"。开启后,只显示公开的帖子
+- 点击器的饼干图片现在可以换成网盘中的图片
+- [绘画聊天](./draw-room.md#绘画)中,橡皮擦的浓度现在可以与笔分开设置。粗细・浓度也可以用数值输入
+- [审核制注册](./approval-signup.md)中,待审核的账号现在不会被其他人看到
+- 在设置为不接受带 +标签的邮箱地址・含点号的 Gmail 地址的服务器上,拒绝注册时,注册表单中现在会显示原因
+- 修复了浏览器有时会因加载中的画面而将页面判定为英语并建议自动翻译的问题
+- 调整了[第三方登录](./social-login.md)的次数限制和拒绝登录的条件
+- 官方的变更方面,首次加载变快,色彩校正中新增了白平衡。折叠关键词和定时发布的问题也已修复
+- 与官方保持一致,服务器指标・作业队列小组件现在只有版主・管理员可以使用
+- 与官方保持一致,两步验证设置进行到一半的人需要从头重新设置
+- 面向服务器管理员:与官方保持一致,**现在需要 Node.js v24.24.0 及以上,或 v26.15.1 及以上**(请在更新前先升级 Node.js)。pnpm 版本为 `12.30.0`。详情请参阅[从零开始搭建](../self-hosting/install.md)
+- 面向服务器管理员:现在可以在所有页面的 `<head>` 中添加 `<meta>`・`<link>` 标签(用于网站所有权验证・OGP・`rel="me"` 等)。详情请参阅[JUICE 独有功能设置](./settings.md)
+- 面向服务器管理员:审核制注册中,注册统计和 `userCreated` 的 Webhook 现在改为在批准时计入
+- 面向服务器管理员:与官方保持一致,频道的颜色现在只能使用颜色代码(`#rgb` 或 `#rrggbb`)
+- 面向开发者:`notes/timeline`・`notes/hybrid-timeline` 新增 `onlyPublic`。与官方保持一致,流的 `queueStats`・`serverStats` 现在仅限版主・管理员使用。上传文件(`drive/files/create`)时如果通过表单发送令牌,需将 `i` 放在 `file` 之前发送
+- 数据库迁移为官方的 `1797747921883-NormalizeChannelColor`・`1798002906405-ClearUsedTwoFactorTempSecret`,以及 JUICE 的 `1791992907383-ChannelFederationTag`・`1793534056228-UserPendingApprovalIndex`,共 4 个
+
 ## v2026.12.0-juice+6.0
 
 此版本跟进官方 Misskey 2026.12.0（官方的变更请参阅[官方更新日志](https://github.com/misskey-dev/misskey/blob/develop/CHANGELOG.md)）。由于官方版本号提升，JUICE 的版本从 5.x 变为 6.0。没有 JUICE 独有的新功能。

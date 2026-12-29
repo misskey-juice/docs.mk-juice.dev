@@ -24,7 +24,9 @@ Juice Server 擁有多個標準 Misskey 中沒有的獨有功能。這些獨有�
 - [匯入核准](./import-approval.md): 需要核准的匯入類型(預設只有追隨,也可以選擇靜音・封鎖・清單・天線)
 - 歡迎頁面・「新增帳戶」選單中「使用邀請碼註冊」按鈕、「探索其他伺服器」按鈕的顯示・隱藏
 - 啟動載入畫面顯示的自訂啟動語
+- [頻道聯合](./channel-federation.md)中聯合用主題標籤的前綴(預設為 `juice_channel_`)
+- 要加入所有頁面 `<head>` 的標籤(「頁面的 `<head>`」)。可用於網站擁有權驗證・OGP・`rel="me"` 等(最多 8192 個字元)。只有 `<meta>` 和 `<link>` 會生效,其他標籤(`<script>` 等)會被忽略。`<link>` 只有 `rel` 為 `me`・`alternate`・`canonical`・`author`・`license`・`pgpkey`・`privacy-policy`・`terms-of-service`・`help` 的才會生效。在貼文頁面、使用者頁面等原本就會輸出同名 meta 的頁面上,以該頁面原本的為優先
 
-個人設定([小工具位置](./widget-position.md)、時間軸分頁列中顯示哪些時間軸及其順序、包含裝飾性 MFM 的貼文自動僅本機化、MFM 搜尋框使用的搜尋引擎、放在貼文「+」旁邊的收藏・表情回應按鈕、不轉換貓貼文文字的設定、[跟隨遠端表情符號的反應](./reaction-enhancements.md#跟隨回應)的設定、[附加小說 txt 時預設不允許下載](./novel.md#不允許下載附加的-txt)的設定等)與此不同,需在 `/settings/juice` 中另行變更。
+個人設定([小工具位置](./widget-position.md)、時間軸分頁列中顯示哪些時間軸及其順序、包含裝飾性 MFM 的貼文自動僅本機化、MFM 搜尋框使用的搜尋引擎、放在貼文「+」旁邊的收藏・表情回應按鈕、不轉換貓貼文文字的設定、[跟隨遠端表情符號的反應](./reaction-enhancements.md#跟隨回應)的設定、[附加小說 txt 時預設不允許下載](./novel.md#不允許下載附加的-txt)的設定、[吉祥物](./mascot.md)等)與此不同,需在 `/settings/juice` 中另行變更。
 
 各功能的詳細內容,請參閱相應頁面。

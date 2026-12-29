@@ -34,6 +34,10 @@ outline: false
 - [天線](./antenna.md)
 - [匯入核准](./import-approval.md)
 - [JUICE 入口頁面](./entrance.md)
+- [託管遊戲](./hosted-games.md)
+- [吉祥物](./mascot.md)
+- [頻道聯合](./channel-federation.md)
+- [網頁搜尋](./web-search.md)
 
 ## 其他
 

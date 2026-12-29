@@ -34,6 +34,10 @@ Juice Server의 기반이 되는 [misskey-juice](https://github.com/misskey-juic
 - [안테나](./antenna.md)
 - [가져오기 승인](./import-approval.md)
 - [JUICE 입구 페이지](./entrance.md)
+- [게임 보관소](./hosted-games.md)
+- [마스코트](./mascot.md)
+- [채널 연합](./channel-federation.md)
+- [웹 검색](./web-search.md)
 
 ## 기타
 

@@ -34,6 +34,10 @@ Juice Serverの元になっている[misskey-juice](https://github.com/misskey-j
 - [アンテナ](./antenna.md)
 - [インポートの承認](./import-approval.md)
 - [JUICEのエントランス](./entrance.md)
+- [ゲーム置き場](./hosted-games.md)
+- [マスコット](./mascot.md)
+- [チャンネルの連合](./channel-federation.md)
+- [Web検索](./web-search.md)
 
 ## その他
 

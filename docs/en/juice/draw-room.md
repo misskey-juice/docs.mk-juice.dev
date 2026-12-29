@@ -33,12 +33,12 @@ Each person can host up to 5 rooms at the same time by default (this depends on 
 ## Drawing
 
 - **Pen**: supports pen pressure from pen tablets and similar devices. You can choose the "Normal brush", "Soft (watercolor) brush", "Pixel (crisp)", or "Fill enclosed area" brush. With "Fill enclosed area", the area you trace around is filled when using the pen, and erased all at once when using the eraser.
-- **Eraser**: its size can be set separately from the pen.
+- **Eraser**: its size and opacity (how strongly it erases) can be set separately from the pen.
 - **Fill (bucket)**: fills the area enclosed by lines around the point you click.
 - **Shapes**: draw a line, rectangle, ellipse, or triangle in the area you drag. Choose "Outline only" (with adjustable line width) or "Filled". Holding Shift makes a square, circle, or triangle with equal width and height, and keeps lines at 45° angles. The shape tool remembers its own width and opacity, separately from the pen.
 - **Paint inside lines**: lets you paint only inside the lines that enclose the point where you start drawing. Combined with the "Fill enclosed area" brush, it fills only the parts enclosed by lines within the area you traced (or erases them with the eraser).
 - **Eyedropper**: picks a color from the canvas. You can also press `I`, or click while holding Alt.
-- **Color, size, and opacity**: the maximum size depends on the canvas size.
+- **Color, size, and opacity**: the maximum size depends on the canvas size. Press the size or opacity number to enter a value as a number (press `Enter` or outside it to apply, and `Esc` to cancel; opacity is 5–100%).
 - **Undo / redo**: you can undo drawing, moving, and rotating strokes, deleting selected strokes, and clearing or deleting draft layers. Undo with `Ctrl+Z`; redo with `Ctrl+Shift+Z` or `Ctrl+Y`. On touch devices, tap with two fingers to undo and with three fingers to redo.
 - **Color palette**: pick colors from a hue wheel, saved colors, recent colors, or by color code, RGB, or HSV. Changing the color keeps your current tool.
 - **Pressure settings**: "Pressure changes size" and "Pressure changes opacity" can be turned on or off separately (opacity isn't available for the dot brush), and others see your strokes the same way. The pen size is chosen as a percentage of the canvas (1–250%), and size and opacity are remembered.

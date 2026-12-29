@@ -24,7 +24,9 @@ Juice Server 拥有多个标准 Misskey 中没有的独有功能。这些独有�
 - [导入审批](./import-approval.md): 需要批准的导入类型(默认只有关注,也可以选择静音・屏蔽・列表・天线)
 - 欢迎页面・「添加账户」菜单中「使用邀请码注册」按钮、「探索其他服务器」按钮的显示・隐藏
 - 启动加载画面显示的自定义启动语
+- [频道联合](./channel-federation.md)中,联合用话题标签的前缀(默认为 `juice_channel_`)
+- 要添加到所有页面 `<head>` 的标签(「页面的 `<head>`」)。可用于网站所有权验证・OGP・`rel="me"` 等(最多 8192 个字符)。只有 `<meta>` 和 `<link>` 会生效,其他标签(`<script>` 等)会被忽略。`<link>` 只有 `rel` 为 `me`・`alternate`・`canonical`・`author`・`license`・`pgpkey`・`privacy-policy`・`terms-of-service`・`help` 的才会生效。在帖子页、用户页等本身已输出同名 meta 的页面上,以该页面原有的 meta 为准
 
-个人设置([小组件位置](./widget-position.md)、时间线标签栏中显示哪些时间线及其顺序、包含装饰性 MFM 的帖子自动仅本地化、MFM 搜索框使用的搜索引擎、放在帖子"+"旁边的收藏・表情回应按钮、不转换猫帖子文字的设置、[跟随远程表情符号的回应](./reaction-enhancements.md#跟随回应)的设置、[附加小说 txt 时默认不允许下载](./novel.md#不允许下载附加的-txt)的设置等)与此不同,需在 `/settings/juice` 中单独更改。
+个人设置([小组件位置](./widget-position.md)、时间线标签栏中显示哪些时间线及其顺序、包含装饰性 MFM 的帖子自动仅本地化、MFM 搜索框使用的搜索引擎、放在帖子"+"旁边的收藏・表情回应按钮、不转换猫帖子文字的设置、[跟随远程表情符号的回应](./reaction-enhancements.md#跟随回应)的设置、[附加小说 txt 时默认不允许下载](./novel.md#不允许下载附加的-txt)的设置、[吉祥物](./mascot.md)等)与此不同,需在 `/settings/juice` 中单独更改。
 
 各功能的详细内容,请参阅相应页面。

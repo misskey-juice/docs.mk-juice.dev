@@ -5,6 +5,31 @@ Major changes to misskey-juice's JUICE-specific features. This does not include 
 > [!note]
 > This page is updated manually and may lag behind the [Japanese changelog](../../juice/changelog.md). If you need the latest information, please check the Japanese page (or the GitHub releases page above) as well.
 
+## v2026.12.1-juice+6.1
+
+A release that follows upstream Misskey 2026.12.1 (including security fixes; see the [upstream changelog](https://github.com/misskey-dev/misskey/blob/develop/CHANGELOG.md) for upstream changes).
+
+- Added [hosted games](./hosted-games.md). HTML games placed on the server (such as Scratch games exported with TurboWarp) can be played on the Misskey Games page. If you are logged in, saves are stored in your account
+- Added a [mascot](./mascot.md). When turned on under "JUICE" in settings, nyanpuppu wanders around the screen (off by default)
+- Added [channel federation](./channel-federation.md). When a federation hashtag is set on a channel, posts in that channel are also delivered publicly to other servers (if none is set, the channel is not federated, as before)
+- A [web search](./web-search.md) box can now be placed above the timeline and in widgets
+- Added "Hide home, followers-only, and direct notes" to the "..." menu of the Home and Social timelines. When turned on, only public posts are shown
+- The cookie image in the Clicker can now be changed to an image from the drive
+- In [drawing chat](./draw-room.md#drawing), the eraser's opacity can now be set separately from the pen. Size and opacity can also be entered as numbers
+- With [approval-based signup](./approval-signup.md), accounts pending approval are no longer visible to other people
+- On servers set to reject email addresses with a +tag or Gmail addresses containing dots, the signup form now shows the reason when a signup is refused
+- Fixed the loading screen sometimes causing browsers to detect the page as English and offer automatic translation
+- Revised the rate limiting of [linked login](./social-login.md) and the conditions for refusing a login
+- From upstream: the initial load is faster, and white balance was added to color correction. Bugs in word mute and scheduled notes were also fixed
+- Following upstream, the server metrics and job queue widgets can now be used only by moderators and admins
+- Following upstream, people who were in the middle of setting up two-factor authentication need to start the setup over from the beginning
+- For server admins: following upstream, **Node.js v24.24.0 or later, or v26.15.1 or later, is now required** (upgrade Node.js before updating). The pnpm version is `12.30.0`. See [Building from scratch](../self-hosting/install.md) for details
+- For server admins: `<meta>` and `<link>` tags can now be added to the `<head>` of every page (for site ownership verification, OGP, `rel="me"`, and so on). See [JUICE feature settings](./settings.md) for details
+- For server admins: with approval-based signup, a signup is now counted in the signup statistics and the `userCreated` webhook when it is approved
+- For server admins: following upstream, a channel's color can now only be a color code (`#rgb` or `#rrggbb`)
+- For developers: added `onlyPublic` to `notes/timeline` and `notes/hybrid-timeline`. Following upstream, `queueStats` and `serverStats` on the stream are now for moderators and admins only. When sending the token as a form field in a file upload (`drive/files/create`), send `i` before `file`
+- Four migrations: `1797747921883-NormalizeChannelColor` and `1798002906405-ClearUsedTwoFactorTempSecret` from upstream, and `1791992907383-ChannelFederationTag` and `1793534056228-UserPendingApprovalIndex` from JUICE
+
 ## v2026.12.0-juice+6.0
 
 This release follows upstream Misskey 2026.12.0 (see the [upstream changelog](https://github.com/misskey-dev/misskey/blob/develop/CHANGELOG.md) for upstream changes). Because the upstream version changed, the JUICE version moves from 5.x to 6.0. There are no new JUICE-specific features.

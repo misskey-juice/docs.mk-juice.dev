@@ -5,6 +5,31 @@ misskey-juice의 JUICE 고유 기능에 관한 주요 변경 이력입니다. �
 > [!note]
 > 이 페이지는 수동으로 갱신되며, [일본어 변경 이력](../../juice/changelog.md)보다 반영이 늦을 수 있습니다. 최신 정보가 필요하시면 일본어 페이지(또는 위 GitHub 릴리스 페이지)도 함께 확인해 주세요.
 
+## v2026.12.1-juice+6.1
+
+본가 Misskey 2026.12.1 추종에 맞춘 릴리스입니다(보안 수정 포함. 본가의 변경 사항은 [본가 변경 이력](https://github.com/misskey-dev/misskey/blob/develop/CHANGELOG.md)을 참고).
+
+- [게임 보관소](./hosted-games.md)를 추가. 서버에 올려 둔 HTML 게임(TurboWarp로 내보낸 Scratch 게임 등)을 Misskey Games 페이지에서 플레이할 수 있음. 로그인한 상태라면 세이브는 계정에 저장됨
+- [마스코트](./mascot.md)를 추가. 설정의 "JUICE"에서 켜면 nyanpuppu가 화면 위를 돌아다님(처음에는 꺼져 있음)
+- [채널 연합](./channel-federation.md)을 추가. 채널에 연합용 해시태그를 설정하면 그 채널의 게시물이 다른 서버에도 공개로 전달됨(설정하지 않으면 지금까지처럼 연합하지 않음)
+- [웹 검색](./web-search.md) 창을 타임라인 위와 위젯에 둘 수 있도록 함
+- 홈・소셜 타임라인의 "…" 메뉴에 "홈·팔로워 전용·다이렉트 노트 숨기기"를 추가. 켜면 공개 게시물만 표시함
+- 클리커의 쿠키 이미지를 드라이브의 이미지로 바꿀 수 있도록 함
+- [그림 채팅](./draw-room.md#그리기)에서 지우개의 농도를 펜과 별도로 설정할 수 있도록 함. 굵기・농도는 수치로도 입력할 수 있음
+- [승인제 신규 가입](./approval-signup.md)에서 승인 대기 중인 계정이 다른 사람에게 보이지 않도록 함
+- +태그가 붙은 이메일 주소・점이 들어간 Gmail 주소를 받지 않도록 설정한 서버에서, 가입을 거절했을 때 가입 양식에 이유가 표시되도록 함
+- 로딩 중 화면 때문에 브라우저가 페이지를 영어로 판정해 자동 번역을 권하는 경우가 있던 문제를 수정
+- [연동 로그인](./social-login.md)의 횟수 제한과 로그인을 거절하는 조건을 재검토
+- 본가의 변경으로, 첫 로딩이 빨라지고 색조 보정에 화이트 밸런스가 추가됨. 단어 뮤트나 예약 게시물의 문제도 수정됨
+- 본가에 맞춰 서버 통계・작업 대기열 위젯은 모더레이터・관리자만 사용할 수 있도록 함
+- 본가에 맞춰, 2단계 인증 설정을 진행하던 중이었던 사람은 설정을 처음부터 다시 해야 함
+- 서버 관리자용: 본가에 맞춰 **Node.js v24.24.0 이상 또는 v26.15.1 이상이 필요해짐**(업데이트 전에 Node.js를 올릴 것). pnpm은 `12.30.0`. 자세한 내용은 [처음부터 구축하기](../self-hosting/install.md)를 참고
+- 서버 관리자용: 모든 페이지의 `<head>`에 `<meta>`・`<link>` 태그를 추가할 수 있도록 함(사이트 소유권 확인・OGP・`rel="me"` 등에 사용). 자세한 내용은 [JUICE 고유 기능 설정](./settings.md)을 참고
+- 서버 관리자용: 승인제 신규 가입에서 가입 통계와 `userCreated` Webhook을 승인했을 때 세도록 함
+- 서버 관리자용: 본가에 맞춰 채널 색은 컬러 코드(`#rgb` 또는 `#rrggbb`)만 쓸 수 있도록 함
+- 개발자용: `notes/timeline`・`notes/hybrid-timeline`에 `onlyPublic`을 추가. 본가에 맞춰 스트리밍의 `queueStats`・`serverStats`는 모더레이터・관리자만 쓸 수 있도록 함. 파일 업로드(`drive/files/create`)에서 토큰을 폼으로 보낼 때는 `i`를 `file`보다 앞에 보내야 함
+- 마이그레이션은 본가의 `1797747921883-NormalizeChannelColor`・`1798002906405-ClearUsedTwoFactorTempSecret`과 JUICE의 `1791992907383-ChannelFederationTag`・`1793534056228-UserPendingApprovalIndex` 4개
+
 ## v2026.12.0-juice+6.0
 
 본가 Misskey 2026.12.0을 따라가는 릴리스입니다(본가의 변경 사항은 [본가의 변경 이력](https://github.com/misskey-dev/misskey/blob/develop/CHANGELOG.md)을 참고하세요). 본가의 버전이 올라갔기 때문에 JUICE의 버전은 5.x에서 6.0이 되었습니다. JUICE 고유의 새 기능은 없습니다.

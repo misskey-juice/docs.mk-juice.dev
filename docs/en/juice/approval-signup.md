@@ -42,6 +42,8 @@ A single sentence, like "I want to post my illustrations," is also perfectly fin
 
 Once you submit the form, the account itself is created, but **you cannot log in until it is approved.** At this point, a **confirmation code** for checking your application status is shown on screen. **Make sure to copy it right away** (see "Checking your status later" below).
 
+While it is pending approval, the account cannot be seen by other people (it does not appear in profiles, search, mentions, and so on, and cannot be seen from other servers either; moderators can see it).
+
 ### 3. An admin reviews your reason for registration
 
 An admin (a user with moderator or admin permissions) reviews your reason for registration and either approves or rejects it. Review time varies case by case.

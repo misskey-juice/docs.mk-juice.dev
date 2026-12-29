@@ -34,6 +34,10 @@ outline: false
 - [天线](./antenna.md)
 - [导入审批](./import-approval.md)
 - [JUICE 入口页面](./entrance.md)
+- [托管游戏](./hosted-games.md)
+- [吉祥物](./mascot.md)
+- [频道联合](./channel-federation.md)
+- [网页搜索](./web-search.md)
 
 ## 其他
 
