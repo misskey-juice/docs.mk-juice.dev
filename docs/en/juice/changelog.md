@@ -5,6 +5,24 @@ Major changes to misskey-juice's JUICE-specific features. This does not include 
 > [!note]
 > This page is updated manually and may lag behind the [Japanese changelog](../../juice/changelog.md). If you need the latest information, please check the Japanese page (or the GitHub releases page above) as well.
 
+## v2026.12.1-juice+6.2
+
+A release that includes security fixes.
+
+- Added ["Mutuals only" visibility](./mutual-only.md). Posts are delivered only to people you mutually follow at the time of posting (including people on other servers)
+- Pressing the ["." key](./period-key.md) on the timeline and similar pages now loads new notes (while scrolled down, it takes you back to the top)
+- The preview for [emoji requests](./emoji-request.md) can now also show the emoji next to your own name
+- Fixed followers-only and direct drafts being posted publicly to the channel when they were restored into a channel's post form. They are now posted outside the channel, with the draft's visibility
+- Fixed an issue where, after posting a draft from a post form such as the one above the timeline, whatever you wrote next was also posted to the draft's channel or as a reply to the draft's reply target
+- Fixed unfinished text being lost when a draft was restored. It now comes back after the draft is posted or scheduled, or when you reset the form
+- Fixed scheduled direct posts not reaching people on other servers when an earlier choice of "Defederate" was still in effect
+- Fixed renotes without a quote made with "Direct" visibility becoming impossible to delete
+- The addressees and delivery targets of poll updates now match the visibility of the post
+- For notes returned with their contents hidden, information other than the text is now removed as well
+- For server admins: the [JUICE settings](./settings.md) in the control panel are now divided under headings by purpose. You can see the current state, changed items, and input errors at a glance
+- For developers: added `isMutualOnly` to `notes/create`, `notes/drafts/create`, and `notes/drafts/update`. See ["Mutuals only" visibility](./mutual-only.md#for-developers) for details
+- One migration: `1798571622887-NoteMutualOnly` from JUICE
+
 ## v2026.12.1-juice+6.1
 
 A release that follows upstream Misskey 2026.12.1 (including security fixes; see the [upstream changelog](https://github.com/misskey-dev/misskey/blob/develop/CHANGELOG.md) for upstream changes).

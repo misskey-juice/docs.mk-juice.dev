@@ -38,6 +38,8 @@ outline: false
 - [吉祥物](./mascot.md)
 - [频道联合](./channel-federation.md)
 - [网页搜索](./web-search.md)
+- [可见性"仅互关"](./mutual-only.md)
+- [用"."键刷新](./period-key.md)
 
 ## 其他
 

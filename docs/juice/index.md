@@ -38,6 +38,8 @@ Juice Serverの元になっている[misskey-juice](https://github.com/misskey-j
 - [マスコット](./mascot.md)
 - [チャンネルの連合](./channel-federation.md)
 - [Web検索](./web-search.md)
+- [公開範囲「相互のみ」](./mutual-only.md)
+- [「.」キーでの更新](./period-key.md)
 
 ## その他
 

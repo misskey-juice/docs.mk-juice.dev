@@ -38,6 +38,8 @@ outline: false
 - [吉祥物](./mascot.md)
 - [頻道聯合](./channel-federation.md)
 - [網頁搜尋](./web-search.md)
+- [可見性「僅互相追隨」](./mutual-only.md)
+- [用「.」鍵重新整理](./period-key.md)
 
 ## 其他
 

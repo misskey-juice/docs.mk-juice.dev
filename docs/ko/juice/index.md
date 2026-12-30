@@ -38,6 +38,8 @@ Juice Server의 기반이 되는 [misskey-juice](https://github.com/misskey-juic
 - [마스코트](./mascot.md)
 - [채널 연합](./channel-federation.md)
 - [웹 검색](./web-search.md)
+- [공개 범위 "맞팔로우만"](./mutual-only.md)
+- ["." 키로 새로고침](./period-key.md)
 
 ## 기타
 

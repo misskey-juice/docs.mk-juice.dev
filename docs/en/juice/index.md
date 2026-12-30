@@ -38,6 +38,8 @@ outline: false
 - [Mascot](./mascot.md)
 - [Channel federation](./channel-federation.md)
 - [Web search](./web-search.md)
+- ["Mutuals only" visibility](./mutual-only.md)
+- [Refreshing with the "." key](./period-key.md)
 
 ## Other
 
