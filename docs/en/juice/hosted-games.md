@@ -6,6 +6,7 @@ A feature that lets you play HTML games placed on the server (such as Scratch ga
 
 - The games placed on the server are listed under "Misskey Games" in the navigation bar (`/games`). Choosing a game opens that game's page (`/games/<name>`).
 - The game's page shows the game's description, who made it, and the controls. With "Fullscreen", you can play with the game filling the whole screen.
+- On a game's page, character keys (letters, numbers, and symbols) are used to control the game. Misskey's keyboard shortcuts, such as "S" to open the search, do not work there. After you click text or a button outside the game, the first key press returns you to the game, and later presses reach it.
 - You can play even if you are not logged in.
 
 ## Saves

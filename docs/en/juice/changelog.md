@@ -16,6 +16,7 @@ A release that includes security fixes.
 - Fixed an issue where, after posting a draft from a post form such as the one above the timeline, whatever you wrote next was also posted to the draft's channel or as a reply to the draft's reply target
 - Fixed unfinished text being lost when a draft was restored. It now comes back after the draft is posted or scheduled, or when you reset the form
 - Fixed scheduled direct posts not reaching people on other servers when an earlier choice of "Defederate" was still in effect
+- Fixed the keys used to play [hosted games](./hosted-games.md) triggering Misskey's keyboard shortcuts (such as opening the search or switching dark mode), for example after clicking outside the game
 - Fixed renotes without a quote made with "Direct" visibility becoming impossible to delete
 - The addressees and delivery targets of poll updates now match the visibility of the post
 - For notes returned with their contents hidden, information other than the text is now removed as well
