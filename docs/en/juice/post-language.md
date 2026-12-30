@@ -14,7 +14,8 @@ From the JUICE feature settings, you can filter which posts appear on the Home, 
 
 - It applies to all timelines.
 - Renotes are judged by the language of the renoted note.
-- When the filter is active (one or more languages selected), notes with no language specified are also filtered out and hidden.
+
+Notes with no language specified are always shown, even when the filter is active (one or more languages selected).
 
 You can also toggle this directly from the "..." menu on the timeline screen, or from the Deck "Timeline" column.
 
