@@ -19,6 +19,7 @@ A release that includes security fixes.
 - Fixed scheduled direct posts not reaching people on other servers when an earlier choice of "Defederate" was still in effect
 - Fixed the keys used to play [hosted games](./hosted-games.md) triggering Misskey's keyboard shortcuts (such as opening the search or switching dark mode), for example after clicking outside the game
 - Fixed unfinished notes being lost when you posted from a post form that doesn't save drafts, such as the share page or a note made from a Drive file
+- Fixed an unfinished note showing up in the post form instead of the drawing or text you were about to post from the [drawing chat](./draw-room.md), [Doodle](./doodle.md), or the [novel editor](./novel-editor.md)
 - Fixed the "uploading" display never going away when the connection was lost during a file upload. You are now told that it failed
 - Fixed renotes without a quote made with "Direct" visibility becoming impossible to delete
 - The addressees and delivery targets of poll updates now match the visibility of the post
