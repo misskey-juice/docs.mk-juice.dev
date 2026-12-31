@@ -36,6 +36,7 @@ Juice Serverには、標準のMisskeyには無い独自機能がいくつかあ�
 
 - [リレータイムライン](./relay-timeline.md)の有効・無効
 - [メディアタイムライン](./media-timeline.md)の有効・無効
+- [JUICE Wrapped](./wrapped.md)の有効・無効
 - [ユーザーランキング](./user-ranking.md)の集計期間・表示人数
 - [絵チャ](./draw-room.md)の有効・無効、1つの部屋の線のデータ量の上限
 - [LaTeX(数式)表示](./latex.md)の有効・無効

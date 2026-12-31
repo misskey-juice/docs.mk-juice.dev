@@ -9,6 +9,7 @@ Major changes to misskey-juice's JUICE-specific features. This does not include 
 
 A release that includes security fixes.
 
+- Added [JUICE Wrapped](./wrapped.md). Look back on a year of your notes and reactions in slides (only you can see them), and attach the summary image to a note
 - Added ["Mutuals only" visibility](./mutual-only.md). Posts are delivered only to people you mutually follow at the time of posting (including people on other servers)
 - Pressing the ["." key](./period-key.md) on the timeline and similar pages now loads new notes (while scrolled down, it takes you back to the top)
 - The preview for [emoji requests](./emoji-request.md) can now also show the emoji next to your own name
@@ -17,9 +18,12 @@ A release that includes security fixes.
 - Fixed unfinished text being lost when a draft was restored. It now comes back after the draft is posted or scheduled, or when you reset the form
 - Fixed scheduled direct posts not reaching people on other servers when an earlier choice of "Defederate" was still in effect
 - Fixed the keys used to play [hosted games](./hosted-games.md) triggering Misskey's keyboard shortcuts (such as opening the search or switching dark mode), for example after clicking outside the game
+- Fixed unfinished notes being lost when you posted from a post form that doesn't save drafts, such as the share page or a note made from a Drive file
+- Fixed the "uploading" display never going away when the connection was lost during a file upload. You are now told that it failed
 - Fixed renotes without a quote made with "Direct" visibility becoming impossible to delete
 - The addressees and delivery targets of poll updates now match the visibility of the post
 - For notes returned with their contents hidden, information other than the text is now removed as well
+- For server admins: JUICE Wrapped can be turned on or off under "Features" in the [JUICE settings](./settings.md) (on by default)
 - For server admins: the [JUICE settings](./settings.md) in the control panel are now divided under headings by purpose. You can see the current state, changed items, and input errors at a glance
 - For developers: added `isMutualOnly` to `notes/create`, `notes/drafts/create`, and `notes/drafts/update`. See ["Mutuals only" visibility](./mutual-only.md#for-developers) for details
 - One migration: `1798571622887-NoteMutualOnly` from JUICE

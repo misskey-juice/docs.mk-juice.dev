@@ -101,6 +101,7 @@ const jaSidebar = [
 			{ text: "Web検索", link: "/juice/web-search" },
 			{ text: "公開範囲「相互のみ」", link: "/juice/mutual-only" },
 			{ text: "「.」キーでの更新", link: "/juice/period-key" },
+			{ text: "JUICE Wrapped(1年のふりかえり)", link: "/juice/wrapped" },
 			{ text: "絵文字申請", link: "/juice/emoji-request" },
 			{
 				text: "アバターデコレーション申請",
@@ -198,6 +199,7 @@ const enSidebar = [
 			{ text: "Web search", link: "/en/juice/web-search" },
 			{ text: "\"Mutuals only\" visibility", link: "/en/juice/mutual-only" },
 			{ text: "Refreshing with the \".\" key", link: "/en/juice/period-key" },
+			{ text: "JUICE Wrapped (a year in review)", link: "/en/juice/wrapped" },
 			{ text: "Emoji requests", link: "/en/juice/emoji-request" },
 			{
 				text: "Avatar decoration requests",
@@ -295,6 +297,7 @@ const koSidebar = [
 			{ text: "웹 검색", link: "/ko/juice/web-search" },
 			{ text: "공개 범위 \"맞팔로우만\"", link: "/ko/juice/mutual-only" },
 			{ text: "\".\" 키로 새로고침", link: "/ko/juice/period-key" },
+			{ text: "JUICE Wrapped(1년 돌아보기)", link: "/ko/juice/wrapped" },
 			{ text: "이모지 신청", link: "/ko/juice/emoji-request" },
 			{
 				text: "아바타 데코레이션 신청",
@@ -389,6 +392,7 @@ const zhHansSidebar = [
 			{ text: "网页搜索", link: "/zh-hans/juice/web-search" },
 			{ text: "可见性\"仅互关\"", link: "/zh-hans/juice/mutual-only" },
 			{ text: "用\".\"键刷新", link: "/zh-hans/juice/period-key" },
+			{ text: "JUICE Wrapped(年度回顾)", link: "/zh-hans/juice/wrapped" },
 			{ text: "表情符号申请", link: "/zh-hans/juice/emoji-request" },
 			{
 				text: "头像装饰申请",
@@ -483,6 +487,7 @@ const zhHantSidebar = [
 			{ text: "網頁搜尋", link: "/zh-hant/juice/web-search" },
 			{ text: "可見性「僅互相追隨」", link: "/zh-hant/juice/mutual-only" },
 			{ text: "用「.」鍵重新整理", link: "/zh-hant/juice/period-key" },
+			{ text: "JUICE Wrapped(年度回顧)", link: "/zh-hant/juice/wrapped" },
 			{ text: "表情符號申請", link: "/zh-hant/juice/emoji-request" },
 			{
 				text: "頭像裝飾申請",

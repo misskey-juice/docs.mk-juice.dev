@@ -40,6 +40,7 @@ outline: false
 - [网页搜索](./web-search.md)
 - [可见性"仅互关"](./mutual-only.md)
 - [用"."键刷新](./period-key.md)
+- [JUICE Wrapped(年度回顾)](./wrapped.md)
 
 ## 其他
 

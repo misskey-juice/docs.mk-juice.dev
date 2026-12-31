@@ -36,6 +36,7 @@ You can enable or disable original features and change various options, such as 
 
 - Enable/disable the [relay timeline](./relay-timeline.md)
 - Enable/disable the [media timeline](./media-timeline.md)
+- Enable/disable [JUICE Wrapped](./wrapped.md)
 - The aggregation period and number of users shown for [user ranking](./user-ranking.md)
 - Enable/disable [drawing chat](./draw-room.md), and the max stroke data per room
 - Enable/disable [LaTeX (math) rendering](./latex.md)

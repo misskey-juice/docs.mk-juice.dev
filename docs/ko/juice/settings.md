@@ -36,6 +36,7 @@ Juice Server에는 표준 Misskey에는 없는 고유 기능이 여러 가지 �
 
 - [릴레이 타임라인](./relay-timeline.md)의 활성화・비활성화
 - [미디어 타임라인](./media-timeline.md)의 활성화・비활성화
+- [JUICE Wrapped](./wrapped.md)의 활성화・비활성화
 - [사용자 랭킹](./user-ranking.md)의 집계 기간・표시 인원수
 - [그림 채팅](./draw-room.md)의 활성화・비활성화, 한 방의 선 데이터 양 상한
 - [LaTeX(수식) 표시](./latex.md)의 활성화・비활성화

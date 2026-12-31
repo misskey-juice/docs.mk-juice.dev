@@ -40,6 +40,7 @@ Juice Server의 기반이 되는 [misskey-juice](https://github.com/misskey-juic
 - [웹 검색](./web-search.md)
 - [공개 범위 "맞팔로우만"](./mutual-only.md)
 - ["." 키로 새로고침](./period-key.md)
+- [JUICE Wrapped(1년 돌아보기)](./wrapped.md)
 
 ## 기타
 

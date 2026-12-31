@@ -40,6 +40,7 @@ outline: false
 - [網頁搜尋](./web-search.md)
 - [可見性「僅互相追隨」](./mutual-only.md)
 - [用「.」鍵重新整理](./period-key.md)
+- [JUICE Wrapped(年度回顧)](./wrapped.md)
 
 ## 其他
 

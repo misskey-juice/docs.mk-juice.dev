@@ -36,6 +36,7 @@ Juice Server 拥有多个标准 Misskey 中没有的独有功能。这些独有�
 
 - [中继时间线](./relay-timeline.md)的启用・禁用
 - [媒体时间线](./media-timeline.md)的启用・禁用
+- [JUICE Wrapped](./wrapped.md)的启用・禁用
 - [用户排行榜](./user-ranking.md)的统计周期・显示人数
 - [绘画聊天](./draw-room.md)的启用・禁用、单个房间的线条数据量上限
 - [LaTeX(数学公式)显示](./latex.md)的启用・禁用
