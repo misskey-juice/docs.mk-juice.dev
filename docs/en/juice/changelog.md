@@ -22,6 +22,7 @@ A release that includes security fixes.
 - Fixed an unfinished note showing up in the post form instead of the drawing or text you were about to post from the [drawing chat](./draw-room.md), [Doodle](./doodle.md), or the [novel editor](./novel-editor.md)
 - Fixed the "uploading" display never going away when the connection was lost or the server went down during a file upload. You are now told that it failed
 - Fixed an extra, empty error message appearing when an upload failed in places such as the [drawing chat](./draw-room.md), [Doodle](./doodle.md), and the [novel editor](./novel-editor.md)
+- Fixed nothing being shown when actions such as adding to favorites, pinning, muting, or saving settings failed because the server could not be reached
 - Fixed the "Save image to Drive" and "Post image as a note" buttons, which only work when logged in, being shown to logged-out visitors in public [drawing chat](./draw-room.md) rooms that have ended
 - Fixed renotes without a quote made with "Direct" visibility becoming impossible to delete
 - The addressees and delivery targets of poll updates now match the visibility of the post
